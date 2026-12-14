@@ -10,7 +10,7 @@ PhD in Computational Drug Discovery · AI and physics-based molecular modelling
 
 [![Website](https://img.shields.io/badge/Website-yboulaamane.github.io-1f6feb?logo=githubpages&logoColor=white)](https://yboulaamane.github.io)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--2920--3990-green?logo=orcid)](https://orcid.org/0000-0003-2920-3990)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-blue?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=d5IimowAAAAJ)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-blue?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=L_EMgLcAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/yassir-boulaamane)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Yassir-Boulaamane)
 [![X](https://img.shields.io/badge/X-%40yassir__tw-000000?logo=x&logoColor=white)](https://x.com/yassir_tw)
@@ -33,16 +33,6 @@ An interactive, first-principles course on computer-aided drug design: 18 module
 **[Awesome Drug Discovery](https://github.com/yboulaamane/awesome-drug-discovery)** [![Stars](https://img.shields.io/github/stars/yboulaamane/awesome-drug-discovery?style=social)](https://github.com/yboulaamane/awesome-drug-discovery/stargazers)  
 A curated resource list on computational methods for drug discovery.
 
-## More projects
-
-- [QSARBoost](https://github.com/yboulaamane/QSARBoost): a Python framework for building, validating and applying gradient boosting QSAR models.
-- [QSARBioPred](https://github.com/yboulaamane/QSARBioPred): a Jupyter notebook for building QSAR classification models for bioactivity prediction.
-- [EnsembleBBB](https://github.com/yboulaamane/EnsembleBBB): an ensemble machine learning model for predicting blood-brain barrier permeability.
-- [VinaScreen](https://github.com/yboulaamane/VinaScreen): an automated AutoDock Vina script for structure-based virtual screening.
-- [GMXPlotter](https://github.com/yboulaamane/GMXPlotter): a reproducible analysis workflow for GROMACS MD simulations on Google Colab.
-- [CoumarinDB](https://github.com/yboulaamane/CoumarinDB) and [ArtemisiaDB](https://github.com/yboulaamane/ArtemisiaDB): curated databases of naturally occurring coumarins and of secondary metabolites from *Artemisia* species.
-- [comp_chem_colab](https://github.com/yboulaamane/comp_chem_colab): Jupyter notebooks for computational chemists.
-
 ## Tools I work with
 
 **Cheminformatics and ML:** Python, RDKit, scikit-learn, PyTorch, Hugging Face Transformers  
@@ -51,4 +41,4 @@ A curated resource list on computational methods for drug discovery.
 
 ## Publications
 
-Recent papers are listed on my [website](https://yboulaamane.github.io/publications/) and [Google Scholar](https://scholar.google.com/citations?user=d5IimowAAAAJ).
+Recent papers are listed on my [website](https://yboulaamane.github.io/publications/) and [Google Scholar](https://scholar.google.com/citations?user=L_EMgLcAAAAJ).
