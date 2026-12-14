@@ -16,3 +16,5 @@ I am a postdoctoral researcher at InSiliChem, Universitat Autònoma de Barcelona
 - **[BioLatent](https://github.com/yboulaamane/biolatent)** — A [benchmark](https://biolatent.vercel.app) for comparing molecular, protein and nucleic acid representations.
 - **[Learn CADD](https://github.com/yboulaamane/learn-cadd)** — An [interactive course](https://learn-cadd.vercel.app) on computer-aided drug design.
 - **[Awesome Drug Discovery](https://github.com/yboulaamane/awesome-drug-discovery)** [![Stars](https://img.shields.io/github/stars/yboulaamane/awesome-drug-discovery?style=social)](https://github.com/yboulaamane/awesome-drug-discovery/stargazers)   — A list of resources for computational drug discovery.
+- **[mltree-mcp](https://github.com/yboulaamane/mltree-mcp)** — An [MCP server](https://pypi.org/project/mltree-mcp/) that lets coding assistants map machine learning pipelines and track experiments.
+- **[Plainloop](https://github.com/yboulaamane/plainloop)** — An [interactive guide](https://plainloop.vercel.app/) to 53 AI terms with everyday examples and short demos.
